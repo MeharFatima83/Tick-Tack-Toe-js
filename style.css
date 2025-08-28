@@ -1,0 +1,19 @@
+.container{
+    display:flex;
+    gap:10px;
+    width:100%;
+   
+    border:2px solid black;
+    padding:10px;
+}
+.box{
+    border:2px solid rgb(126, 84, 84);
+    width:200px;
+    height:100px;
+    background-color:red(17, 17, 182);
+    
+    justify-content:center;
+    align-items:center;
+    color:white;
+    font-size:20px;
+}
